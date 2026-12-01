@@ -1,4 +1,4 @@
-﻿# android_packages_overlays_SettingsResStamina
+# device-sony-griffin-android_packages_overlays_SettingsResStamina
 
 RRO overlay (`SettingsRes-Stamina-Overlay`) for `device-sony-griffin`.
 
