@@ -3,7 +3,7 @@
     <string name="battery_saver">Modalità STAMINA</string>
     <string name="battery_saver_auto_routine_summary">La modalità STAMINA viene attivata se è probabile che la batteria si scarichi prima della successiva ricarica prevista</string>
     <string name="battery_saver_master_switch_title">Utilizza modalità STAMINA</string>
-    <string name="battery_saver_sticky_description_new">La modalità STAMINA si disattiva quando il livello di carica del telefono è al ^1%</string>
+    <string name="battery_saver_sticky_description_new">La modalità STAMINA si disattiva quando il livello di carica del telefono è al %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Le tue app stanno utilizzando un livello di batteria normale. Se le app consumano troppa batteria, il tuo telefono suggerirà le azioni che puoi eseguire.
 
 Se la carica della batteria è scarsa, puoi attivare la modalità STAMINA."</string>

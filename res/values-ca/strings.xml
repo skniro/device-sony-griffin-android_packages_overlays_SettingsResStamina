@@ -3,7 +3,7 @@
     <string name="battery_saver">Mode STAMINA</string>
     <string name="battery_saver_auto_routine_summary">"El mode STAMINA s'activarà si és probable que us quedeu sense bateria abans de la càrrega habitual següent"</string>
     <string name="battery_saver_master_switch_title">Ús del mode STAMINA</string>
-    <string name="battery_saver_sticky_description_new">El mode STAMINA es desactivarà quan el telèfon estigui al ^1% de bateria</string>
+    <string name="battery_saver_sticky_description_new">El mode STAMINA es desactivarà quan el telèfon estigui al %1$s de bateria</string>
     <string name="battery_tip_dialog_summary_message">"Les vostres aplicacions consumeixen una quantitat normal de bateria. Si en consumeixen massa, el telèfon us suggerirà mesures per evitar-ho.
 
 Si teniu poca bateria, sempre podeu activar el mode STAMINA."</string>

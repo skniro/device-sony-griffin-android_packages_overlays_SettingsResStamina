@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA-Modus</string>
     <string name="battery_saver_auto_routine_summary">Der STAMINA-Modus wird automatisch aktiviert, wenn offenbar wird, dass der Akku wahrscheinlich nicht bis zum nächsten Aufladen hält (ermittelt anhand Ihres üblichen Aufladezeitpunkts)</string>
     <string name="battery_saver_master_switch_title">STAMINA-Modus verwenden</string>
-    <string name="battery_saver_sticky_description_new">Der STAMINA-Modus wird deaktiviert, sobald Ihr Smartphone wieder zu ^1% geladen ist</string>
+    <string name="battery_saver_sticky_description_new">Der STAMINA-Modus wird deaktiviert, sobald Ihr Smartphone wieder zu %1$s geladen ist</string>
     <string name="battery_tip_dialog_summary_message">"Der Akkuverbrauch durch Apps ist normal. Falls der Akku durch Apps zu stark beansprucht wird, werden Ihnen auf dem Smartphone mögliche Maßnahmen vorgeschlagen.
 
 Bei niedrigem Akkustand können Sie jederzeit den STAMINA-Modus aktivieren."</string>

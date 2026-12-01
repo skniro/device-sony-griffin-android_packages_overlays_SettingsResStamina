@@ -3,7 +3,7 @@
     <string name="battery_saver">Mod STAMINA</string>
     <string name="battery_saver_auto_routine_summary">Modul STAMINA se activează dacă este probabil ca bateria să se descarce înainte de următoarea încărcare</string>
     <string name="battery_saver_master_switch_title">Utilizaţi modul STAMINA</string>
-    <string name="battery_saver_sticky_description_new">Modul STAMINA se dezactivează când telefonul este la ^1%</string>
+    <string name="battery_saver_sticky_description_new">Modul STAMINA se dezactivează când telefonul este la %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Aplicaţiile consumă un procent normal de baterie. Dacă aplicaţiile consumă prea multă baterie, telefonul va sugera acţiuni posibile.
 
 Puteţi activa modul STAMINA oricând se descarcă bateria."</string>

@@ -1,4 +1,4 @@
-version: 2.11.1
+version: 2.10.0
 apkFileName: SettingsRes-Stamina-Overlay.apk
 isFrameworkApk: false
 usesFramework:
@@ -14,8 +14,8 @@ packageInfo:
 versionInfo:
   versionCode: 1
   versionName: 1.0
+resourcesAreCompressed: false
 sharedLibrary: false
 sparseResources: false
-compactEntries: false
 doNotCompress:
-- arsc
+- resources.arsc

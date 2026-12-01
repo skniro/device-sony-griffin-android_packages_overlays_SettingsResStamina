@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA模式</string>
     <string name="battery_saver_auto_routine_summary">如果電量很可能在下次慣常充電時間之前耗盡，STAMINA模式就會自動開啟</string>
     <string name="battery_saver_master_switch_title">使用STAMINA模式</string>
-    <string name="battery_saver_sticky_description_new">當您的手機電量達到^1%時，STAMINA模式會關閉</string>
+    <string name="battery_saver_sticky_description_new">當您的手機電量達到%1$s時，STAMINA模式會關閉</string>
     <string name="battery_tip_dialog_summary_message">"您的應用程式目前的耗電量正常。如果應用程式耗電過多，手機將會為您提供操作建議。
 
 如果電量較低，您可以隨時開啟STAMINA模式。"</string>

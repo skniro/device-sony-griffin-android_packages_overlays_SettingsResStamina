@@ -3,7 +3,7 @@
     <string name="battery_saver">โหมด STAMINA</string>
     <string name="battery_saver_auto_routine_summary">โหมด STAMINA จะเปิดขึ้นเมื่อแบตเตอรี่มีโอกาสที่จะหมดก่อนเวลาชาร์จตามปกติของคุณในครั้งต่อไป</string>
     <string name="battery_saver_master_switch_title">ใช้โหมด STAMINA</string>
-    <string name="battery_saver_sticky_description_new">โหมด STAMINA จะปิดเมื่อแบตเตอรี่โทรศัพท์ของคุณอยู่ที่ ^1%</string>
+    <string name="battery_saver_sticky_description_new">โหมด STAMINA จะปิดเมื่อแบตเตอรี่โทรศัพท์ของคุณอยู่ที่ %1$s</string>
     <string name="battery_tip_dialog_summary_message">"แอปกำลังใช้แบตเตอรี่ตามปกติ หากแอปใช้แบตเตอรี่มากเกินไป โทรศัพท์จะแนะนำการดำเนินการที่คุณทำได้
 
 คุณเปิดโหมด STAMINA ได้ทุกเมื่อหากแบตเตอรี่เหลือน้อย"</string>

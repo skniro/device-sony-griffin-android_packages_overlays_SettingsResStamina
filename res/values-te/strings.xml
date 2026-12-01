@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA విధానం</string>
     <string name="battery_saver_auto_routine_summary">మీ తదుపరి సాధారణంగా ఛార్జ్ చేయడానికి ముందు మీ బ్యాటరీ ముగిసినపోయినట్లయితే STAMINA విధానం ఆన్ చేయబడుతుంది</string>
     <string name="battery_saver_master_switch_title">STAMINA విధానా. ఉపయోగిం.</string>
-    <string name="battery_saver_sticky_description_new">మీ ఫోన్^1% వద్ద ఉన్నప్పుడు STAMINA విధానం ఆఫ్ చేయబడుతుంది</string>
+    <string name="battery_saver_sticky_description_new">మీ ఫోన్%1$s వద్ద ఉన్నప్పుడు STAMINA విధానం ఆఫ్ చేయబడుతుంది</string>
     <string name="battery_tip_dialog_summary_message">"మీ అప్లికేషన్‌లు సాధారణ బ్యాటరీ పరిమాణాన్ని ఉపయోగిస్తున్నాయి, అప్లికేషన్‌లు చాలా ఎక్కువ బ్యాటరీని వినియోగిస్తున్నట్లయితే, మీ ఫోన్ మీరు తీసుకునే చర్యలను సూచిస్తుంది.
 
 ఒకవేళ బ్యాటరీ తక్కువ అమలవుతున్నట్లయితే మీకు STAMINA విధానాన్ని ఎల్లప్పుడూ ఆన్ చేయవచ్చు."</string>

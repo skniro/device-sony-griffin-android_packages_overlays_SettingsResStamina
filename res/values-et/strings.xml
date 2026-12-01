@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA režiim</string>
     <string name="battery_saver_auto_routine_summary">STAMINA-režiim lülitub sisse, kui teie aku saab enne tavapärast laadimisaega tõenäoliselt tühjaks</string>
     <string name="battery_saver_master_switch_title">Kasuta STAMINA-režiimi</string>
-    <string name="battery_saver_sticky_description_new">STAMINA-režiim lülitub välja, kui telefoni aku laetuse tase on ^1%</string>
+    <string name="battery_saver_sticky_description_new">STAMINA-režiim lülitub välja, kui telefoni aku laetuse tase on %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Teie rakenduste akukasutus on tavaline. Kui rakendused kasutavad liiga palju akut, soovitab telefon teil midagi ette võtta.
 
 Kui aku hakkab tühjenema, saate alati sisse lülitada STAMINA-režiimi."</string>

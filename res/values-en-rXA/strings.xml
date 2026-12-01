@@ -3,7 +3,7 @@
     <string name="battery_saver">[ŠŢÅḾÎÑÅ ḿöðé one two]</string>
     <string name="battery_saver_auto_routine_summary">[ŠŢÅḾÎÑÅ ḿöðé ţûŕñš öñ îƒ ýöûŕ ɓåţţéŕý îš ļîķéļý ţö ŕûñ öûţ ɓéƒöŕé ýöûŕ ñéхţ ţýþîçåļ çĥåŕĝé one two three four five six seven eight nine ten]</string>
     <string name="battery_saver_master_switch_title">[Ûšé ŠŢÅḾÎÑÅ ḿöðé one two three]</string>
-    <string name="battery_saver_sticky_description_new">[ŠŢÅḾÎÑÅ ḿöðé ţûŕñš öƒƒ ŵĥéñ ýöûŕ þĥöñé îš åţ ^1% one two three four five]</string>
+    <string name="battery_saver_sticky_description_new">[ŠŢÅḾÎÑÅ ḿöðé ţûŕñš öƒƒ ŵĥéñ ýöûŕ þĥöñé îš åţ %1$s one two three four five]</string>
     <string name="battery_tip_dialog_summary_message">"[Ýöûŕ åþþš åŕé ûšîñĝ å ñöŕḿåļ åḿöûñţ öƒ ɓåţţéŕý. Îƒ åþþš ûšé ţöö ḿûçĥ ɓåţţéŕý, ýöûŕ þĥöñé ŵîļļ šûĝĝéšţ åçţîöñš ýöû çåñ ţåķé.
 
 Ýöû çåñ åļŵåýš ţûŕñ öñ ŠŢÅḾÎÑÅ ḿöðé îƒ ýöû’ŕé ŕûññîñĝ ļöŵ öñ ɓåţţéŕý. one two three four five six seven eight nine ten eleven twelve thirteen fourteen fiveteen sixteen seventeen nineteen twenty one two three four five six seven eight nine ten eleven twelve thirteen fourteen]"</string>

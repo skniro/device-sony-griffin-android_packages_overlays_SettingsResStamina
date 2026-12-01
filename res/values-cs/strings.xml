@@ -3,7 +3,7 @@
     <string name="battery_saver">Režim STAMINA</string>
     <string name="battery_saver_auto_routine_summary">Režim STAMINA se zapne, když bude pravděpodobné, že se baterie vybije dřív, než zařízení obvykle nabíjíte.</string>
     <string name="battery_saver_master_switch_title">Použít režim STAMINA</string>
-    <string name="battery_saver_sticky_description_new">Režim STAMINA se vypne, až bude telefon na ^1%</string>
+    <string name="battery_saver_sticky_description_new">Režim STAMINA se vypne, až bude telefon na %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Vaše aplikace spotřebovávají běžné množství baterie. Pokud dojde k velkému zvýšení spotřeby, telefon vám doporučí možné akce.
 
 Pokud vám dochází baterie, můžete aktivovat režim STAMINA."</string>

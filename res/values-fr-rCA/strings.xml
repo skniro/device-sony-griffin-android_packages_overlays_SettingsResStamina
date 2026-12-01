@@ -3,7 +3,7 @@
     <string name="battery_saver">Mode STAMINA</string>
     <string name="battery_saver_auto_routine_summary">"Le mode STAMINA s'active si votre pile risque de s'épuiser avant l'heure de recharge habituelle."</string>
     <string name="battery_saver_master_switch_title">Utiliser le mode STAMINA</string>
-    <string name="battery_saver_sticky_description_new">Le mode STAMINA se désactive lorsque le niveau de charge de la pile de votre téléphone atteint ^1%</string>
+    <string name="battery_saver_sticky_description_new">Le mode STAMINA se désactive lorsque le niveau de charge de la pile de votre téléphone atteint %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Vos applications utilisent une quantité normale d'énergie. Si les applications utilisent trop d'énergie, votre téléphone vous suggérera des mesures à prendre.
 
 Vous pouvez toujours activer le mode STAMINA si la pile est trop faible."</string>

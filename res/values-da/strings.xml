@@ -3,7 +3,7 @@
     <string name="battery_saver">Tilstanden STAMINA</string>
     <string name="battery_saver_auto_routine_summary">STAMINA-tilstand slås til, hvis der er sandsynlighed for, at dit batteri løber tør, før din næste typiske opladning</string>
     <string name="battery_saver_master_switch_title">Brug STAMINA-tilstand</string>
-    <string name="battery_saver_sticky_description_new">STAMINA-tilstand slås fra, når din telefon er på ^1%</string>
+    <string name="battery_saver_sticky_description_new">STAMINA-tilstand slås fra, når din telefon er på %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Dine apps har et normalt batteriforbrug. Hvis apps bruger for meget batteri, foreslår din telefon, hvad du kan gøre.
 
 Du kan altid slå STAMINA-tilstand til, hvis telefonen er ved at løbe tør for batteri."</string>

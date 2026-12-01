@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA মোড</string>
     <string name="battery_saver_auto_routine_summary">আপনার পরবর্তী টিপিক্যাল চার্জের আগে আপনার ব্যাটারির চার্জ চলে গেলে STAMINA মোড চালু হয়ে যায়</string>
     <string name="battery_saver_master_switch_title">STAMINA মোড ব্যবহার করুন</string>
-    <string name="battery_saver_sticky_description_new">আপনার ফোন ^1%-এ থাকার সময়ে STAMINA মোড বন্ধ হয়ে যায়</string>
+    <string name="battery_saver_sticky_description_new">আপনার ফোন %1$s-এ থাকার সময়ে STAMINA মোড বন্ধ হয়ে যায়</string>
     <string name="battery_tip_dialog_summary_message">"আপনার অ্যাপগুলো একটি স্বাভাবিক পরিমাণ ব্যাটারি ব্যবহার করছে। যদি অ্যাপগুলো খুব বেশি পরিমাণ ব্যাটারি ব্যবহার করে তাহলে আপনার ফোন আপনাকে পদক্ষেপগুলি গ্রহণ করার জন্য সুপারিশ করবে। 
 
 আপনার ব্যাটারিতে যদি কম সময় বেঁচে থাকে তাহলে আপনি সবসময় STAMINA মোড চালু করতে পারেন।"</string>

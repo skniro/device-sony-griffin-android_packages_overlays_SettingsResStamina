@@ -3,7 +3,7 @@
     <string name="battery_saver">מצב STAMINA</string>
     <string name="battery_saver_auto_routine_summary">מצב STAMINA מופעל אם סביר שהסוללה תתרוקן לפני הזמן שבו בדרך כלל מתבצעת הטעינה הבאה</string>
     <string name="battery_saver_master_switch_title">השתמש במצב STAMINA</string>
-    <string name="battery_saver_sticky_description_new">מצב STAMINA כבה כשהטלפון מגיע ל-^1%</string>
+    <string name="battery_saver_sticky_description_new">מצב STAMINA כבה כשהטלפון מגיע ל-%1$s</string>
     <string name="battery_tip_dialog_summary_message">"האפליקציות משתמשות בכמות רגילה של צריכת סוללה. אם אפליקציות יצרכו יותר מדי מהסוללה, הטלפון יציע פעולות שאפשר לנקוט.
 
 ניתן תמיד להפעיל את מצב STAMINA אם הסוללה עומדת להתרוקן."</string>

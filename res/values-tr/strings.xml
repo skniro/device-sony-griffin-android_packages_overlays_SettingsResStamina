@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA modu</string>
     <string name="battery_saver_auto_routine_summary">Bir sonraki rutin şarj işleminden önce pilinizin tükenme olasılığı varsa STAMINA modu açılır.</string>
     <string name="battery_saver_master_switch_title">STAMINA modunu kullan</string>
-    <string name="battery_saver_sticky_description_new">Telefonunuz ^1% modundayken STAMINA modu kapanır</string>
+    <string name="battery_saver_sticky_description_new">Telefonunuz %1$s modundayken STAMINA modu kapanır</string>
     <string name="battery_tip_dialog_summary_message">"Uygulamalarınız normal miktarda pil kullanıyor. Uygulamalar çok fazla pil kullanırsa telefonunuz size bazı önerilerde bulunacaktır.
 
 Piliniz azaldığında her zaman STAMINA modunu açabilirsiniz."</string>

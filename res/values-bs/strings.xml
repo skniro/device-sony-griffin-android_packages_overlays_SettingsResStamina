@@ -3,7 +3,7 @@
     <string name="battery_saver">Način rada STAMINA</string>
     <string name="battery_saver_auto_routine_summary">Način rada STAMINA se uključuje ako je vjerovatno da će se baterija istrošiti prije sljedećeg uobičajenog punjenja</string>
     <string name="battery_saver_master_switch_title">Koristi način rada STAMINA</string>
-    <string name="battery_saver_sticky_description_new">Način rada STAMINA se isključuje kada je baterija telefona napunjena ^1%</string>
+    <string name="battery_saver_sticky_description_new">Način rada STAMINA se isključuje kada je baterija telefona napunjena %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Vaše aplikacije troše normalnu količinu energije baterije. Ako prebrzo troše bateriju, telefon će predložiti radnje koje možete preduzeti.
 
 Uvijek možete uključiti način rada STAMINA ako je baterija skoro prazna."</string>

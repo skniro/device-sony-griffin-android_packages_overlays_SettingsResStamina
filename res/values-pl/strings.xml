@@ -3,7 +3,7 @@
     <string name="battery_saver">Tryb STAMINA</string>
     <string name="battery_saver_auto_routine_summary">Tryb STAMINA włącza się, jeżeli bateria prawdopodobnie się wyczerpie przed następnym typowym ładowaniem</string>
     <string name="battery_saver_master_switch_title">Użyj trybu STAMINA</string>
-    <string name="battery_saver_sticky_description_new">Tryb STAMINA wyłączy się, gdy poziom naładowania telefonu wyniesie ^1%</string>
+    <string name="battery_saver_sticky_description_new">Tryb STAMINA wyłączy się, gdy poziom naładowania telefonu wyniesie %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Aplikacje używają normalnej ilości energii. Jeżeli będą zużywać zbyt dużo energii, telefon zaproponuje odpowiednie działania.
 
 Jeżeli bateria będzie się wyczerpywać, możesz zawsze włączyć tryb STAMINA."</string>

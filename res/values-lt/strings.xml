@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA režimas</string>
     <string name="battery_saver_auto_routine_summary">Režimas STAMINA įjungiamas, jei numatoma, kad akumuliatorius išsikraus iki kito įprastai atliekamo įkrovimo</string>
     <string name="battery_saver_master_switch_title">Naudoti režimą STAMINA</string>
-    <string name="battery_saver_sticky_description_new">Režimas STAMINA išjungiamas telefonui pasiekus ^1%</string>
+    <string name="battery_saver_sticky_description_new">Režimas STAMINA išjungiamas telefonui pasiekus %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Programos naudoja įprastą akumuliatoriaus energijos kiekį. Jei programos naudos per daug akumuliatoriaus energijos, telefonas pasiūlys veiksmų, kurių galima imtis.
 
 Jei senka akumuliatoriaus energija, visada galite įjungti režimą STAMINA."</string>

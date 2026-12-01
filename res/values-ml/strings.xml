@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA മോഡ്</string>
     <string name="battery_saver_auto_routine_summary">നിങ്ങൾ സാധാരണയായി അടുത്ത തവണ ചാർജ്ജ് ചെയ്യുന്നതിന് മുമ്പാ ബാറ്ററി തീർന്നുപോകാൻ സാദ്ധ്യതയുണ്ടെങ്കിൽ, STAMINA മോഡ് ഓണാകുന്നു</string>
     <string name="battery_saver_master_switch_title">STAMINA മോഡ് ഉപയോ.</string>
-    <string name="battery_saver_sticky_description_new">നിങ്ങളുടെ ഫോൺ ^1% ആകുമ്പോൾ STAMINA മോഡ് ഓഫാകുന്നു</string>
+    <string name="battery_saver_sticky_description_new">നിങ്ങളുടെ ഫോൺ %1$s ആകുമ്പോൾ STAMINA മോഡ് ഓഫാകുന്നു</string>
     <string name="battery_tip_dialog_summary_message">"നിങ്ങളുടെ ആപ്പുകൾ ബാറ്ററി ഉപയോഗിക്കുന്നത് സാധാരണ അളവിലാണ്. ആപ്പുകൾ വളരെയധികം ബാറ്ററി ഉപയോഗിക്കുന്നുവെങ്കിൽ, നിങ്ങൾക്ക് കൈക്കൊള്ളാവുന്ന നടപടികളെക്കുറിച്ച് ഫോൺ നിർദ്ദേശിക്കും.
 
 നിങ്ങൾക്ക് ബാറ്ററി കുറവാണെങ്കിൽ എപ്പോഴും STAMINA മോഡ് ഓണാക്കാവുന്നതാണ്."</string>

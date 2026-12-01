@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA üzemmód</string>
     <string name="battery_saver_auto_routine_summary">A STAMINA üzemmód bekapcsol, ha az akkumulátor lemerül a töltés várható időpontja előtt</string>
     <string name="battery_saver_master_switch_title">STAMINA üzemmód haszn.</string>
-    <string name="battery_saver_sticky_description_new">A STAMINA üzemmód ^1%-os töltöttségi szint elérésekor kikapcsol</string>
+    <string name="battery_saver_sticky_description_new">A STAMINA üzemmód %1$s-os töltöttségi szint elérésekor kikapcsol</string>
     <string name="battery_tip_dialog_summary_message">"Alkalmazásai akkumulátorhasználata nem tér el az átlagostól. Ha az alkalmazások túlzottan igénybe veszik az akkumulátort, telefonja javaslatot ad a lehetséges intézkedésekre.
 
 Ha az akkumulátor kezd lemerülni, bármikor bekapcsolhatja a STAMINA üzemmódot."</string>

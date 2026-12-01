@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA பயன்முறை</string>
     <string name="battery_saver_auto_routine_summary">உங்கள் பேட்டரி தீர்ந்துபோகும் நிலையில் இருந்தால் வழக்கமான அடுத்த சார்ஜுக்கு முன்பு STAMINA பயன்முறை ஆன் ஆகும்</string>
     <string name="battery_saver_master_switch_title">STAMINA பயன்முறை</string>
-    <string name="battery_saver_sticky_description_new">உங்கள் மொபைலின் பேட்டரி ^1% ஆக இருக்கையில் STAMINA பயன்முறை ஆஃப் ஆகிவிடும்</string>
+    <string name="battery_saver_sticky_description_new">உங்கள் மொபைலின் பேட்டரி %1$s ஆக இருக்கையில் STAMINA பயன்முறை ஆஃப் ஆகிவிடும்</string>
     <string name="battery_tip_dialog_summary_message">"உங்கள் பயன்பாடுகள் வழக்கமான பேட்டரி அளவைப் பயன்படுத்துகின்றன. பயன்பாடுகள் அதிகளவு பேட்டரியைப் பயன்படுத்தினால், நீங்கள் எடுக்கக்கூடிய நடவடிக்கைகளை உங்கள் தொலைபேசி பரிந்துரைக்கும்.
 
 பேட்டரி குறைவாக இருக்கும்போது, STAMINA பயன்முறையைச் செயல்படுத்தலாம்."</string>

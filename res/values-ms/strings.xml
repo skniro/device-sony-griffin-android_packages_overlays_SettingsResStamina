@@ -3,7 +3,7 @@
     <string name="battery_saver">Mod STAMINA</string>
     <string name="battery_saver_auto_routine_summary">Mod STAMINA hidup jika bateri anda berkemungkinan habis sebelum cas biasa anda yang seterusnya</string>
     <string name="battery_saver_master_switch_title">Gunakan mod STAMINA</string>
-    <string name="battery_saver_sticky_description_new">Mod STAMINA mati apabila telefon anda berada dalam ^1%</string>
+    <string name="battery_saver_sticky_description_new">Mod STAMINA mati apabila telefon anda berada dalam %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Aplikasi anda sedang menggunakan jumlah bateri yang normal. Jika aplikasi menggunakan terlalu banyak bateri, telefon anda akan mencadangkan tindakan yang anda boleh ambil.
 
 Anda sentiasa boleh menghidupkan mod STAMINA jika anda bateri anda lemah."</string>

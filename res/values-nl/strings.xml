@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA-modus</string>
     <string name="battery_saver_auto_routine_summary">STAMINA-modus wordt ingeschakeld als de batterij waarschijnlijk leeg raakt vóór de volgende verwachte keer dat u oplaadt.</string>
     <string name="battery_saver_master_switch_title">STAMINA-modus gebruiken</string>
-    <string name="battery_saver_sticky_description_new">STAMINA-modus wordt uitgeschakeld wanneer de telefoon ^1% batterijlading heeft</string>
+    <string name="battery_saver_sticky_description_new">STAMINA-modus wordt uitgeschakeld wanneer de telefoon %1$s batterijlading heeft</string>
     <string name="battery_tip_dialog_summary_message">"De apps gebruiken een normale hoeveelheid batterijlading. Als apps te veel batterijlading gebruiken, stelt de telefoon acties voor die u kunt uitvoeren.
 
 Als de batterij bijna leeg is, kunt u STAMINA-modus activeren."</string>

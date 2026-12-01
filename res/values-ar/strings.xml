@@ -3,7 +3,7 @@
     <string name="battery_saver">وضع STAMINA</string>
     <string name="battery_saver_auto_routine_summary">يتم تشغيل وضع STAMINA إذا كان من المحتمل أن تنفد البطارية قبل موعد الشحن التالي المعتاد</string>
     <string name="battery_saver_master_switch_title">استخدم وضع STAMINA</string>
-    <string name="battery_saver_sticky_description_new">يتم إيقاف تشغيل وضع STAMINA عندما تصل نسبة شحن الهاتف إلى ^1%</string>
+    <string name="battery_saver_sticky_description_new">يتم إيقاف تشغيل وضع STAMINA عندما تصل نسبة شحن الهاتف إلى %1$s</string>
     <string name="battery_tip_dialog_summary_message">"تستهلك التطبيقات كمية اعتيادية من طاقة البطارية. إذا كانت التطبيقات تستهلك الكثير من طاقة البطارية، فسيقترح هاتفك بعض الإجراءات التي يمكنك اتخاذها.
 
 يمكنك دائمًا تشغيل وضع STAMINA إذا كانت البطارية منخفضة."</string>

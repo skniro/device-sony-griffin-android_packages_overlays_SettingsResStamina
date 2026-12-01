@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA 모드</string>
     <string name="battery_saver_auto_routine_summary">배터리가 평소의 다음 충전 시간까지 버티지 못할 가능성이 큰 경우 STAMINA 모드가 켜짐</string>
     <string name="battery_saver_master_switch_title">STAMINA 모드 사용</string>
-    <string name="battery_saver_sticky_description_new">휴대폰이 ^1%가 되면 STAMINA 모드가 꺼짐</string>
+    <string name="battery_saver_sticky_description_new">휴대폰이 %1$s가 되면 STAMINA 모드가 꺼짐</string>
     <string name="battery_tip_dialog_summary_message">"앱의 배터리 사용량이 평소와 같습니다. 앱에서 배터리를 너무 많이 사용하면 휴대폰에서 사용자가 취할 수 있는 조치를 제안합니다.
 
 배터리가 부족하면 언제든지 STAMINA 모드를 사용 설정할 수 있습니다."</string>

@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA režīms</string>
     <string name="battery_saver_auto_routine_summary">Režīms STAMINA ieslēdzas, ja akumulators izlādēsies pirms nākamās parastās uzlādes</string>
     <string name="battery_saver_master_switch_title">Izmantot STAMINA režīmu</string>
-    <string name="battery_saver_sticky_description_new">Režīms STAMINA izslēdzas, kad tālruņa uzlādes līmenis sasniedz ^1%</string>
+    <string name="battery_saver_sticky_description_new">Režīms STAMINA izslēdzas, kad tālruņa uzlādes līmenis sasniedz %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Jūsu lietotnes patērē normālu akumulatora enerģijas apjomu. Ja lietotnes patērē pārāk daudz akumulatora enerģijas, jūsu tālrunī tiks parādītas ieteicamās darbības.
 
 Ja akumulatora uzlādes līmenis ir zems, varat jebkurā laikā ieslēgt STAMINA režīmu."</string>

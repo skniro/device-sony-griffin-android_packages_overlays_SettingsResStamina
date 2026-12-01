@@ -3,7 +3,7 @@
     <string name="battery_saver">Режим STAMINA</string>
     <string name="battery_saver_auto_routine_summary">Режим STAMINA вмикається, якщо заряд може закінчитися швидше, ніж настане звичний час заряджання акумулятора</string>
     <string name="battery_saver_master_switch_title">Використ. режим STAMINA</string>
-    <string name="battery_saver_sticky_description_new">Режим STAMINA вимкнеться, коли рівень заряду телефона досягне ^1%</string>
+    <string name="battery_saver_sticky_description_new">Режим STAMINA вимкнеться, коли рівень заряду телефона досягне %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Програми використовують звичайний обсяг заряду акумулятора. Якщо вони споживатимуть забагато енергії, телефон запропонує відповідні дії.
 
 Ви завжди можете ввімкнути режим STAMINA, коли заряд акумулятора знизиться."</string>

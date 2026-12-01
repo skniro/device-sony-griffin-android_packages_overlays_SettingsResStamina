@@ -3,7 +3,7 @@
     <string name="battery_saver">STAMINA-modus</string>
     <string name="battery_saver_auto_routine_summary">STAMINA-modus slås på hvis det er sannsynlig at batteriet går tomt før du vanligvis lader enheten</string>
     <string name="battery_saver_master_switch_title">Bruk STAMINA-modus</string>
-    <string name="battery_saver_sticky_description_new">STAMINA-modus slås av når telefonen har ^1%</string>
+    <string name="battery_saver_sticky_description_new">STAMINA-modus slås av når telefonen har %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Appene bruker en normal batterimengde. Hvis apper bruker for mye batteri, får du forslag om hva du kan gjøre.
 
 Du kan alltids slå på STAMINA-modus hvis du har lite batteri."</string>

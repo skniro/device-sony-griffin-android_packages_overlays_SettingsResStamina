@@ -3,7 +3,7 @@
     <string name="battery_saver">حالت STAMINA</string>
     <string name="battery_saver_auto_routine_summary">اگر احتمال داشته باشد که شارژ باتری قبل از زمان متداول برای شارژ بعدی تمام شود، حالت STAMINA روشن می‌شود</string>
     <string name="battery_saver_master_switch_title">استفاده از حالت STAMINA</string>
-    <string name="battery_saver_sticky_description_new">وقتی شارژ تلفن ^1% باشد، حالت STAMINA خاموش می‌شود</string>
+    <string name="battery_saver_sticky_description_new">وقتی شارژ تلفن %1$s باشد، حالت STAMINA خاموش می‌شود</string>
     <string name="battery_tip_dialog_summary_message">"میزان مصرف باتری توسط برنامه‌هایتان عادی است. اگر مصرف باتری برنامه‌ها خیلی زیاد باشد، تلفنتان اقداماتی را که می‌توانید انجام دهید، پیشنهاد می‌کند.
 
 اگر شارژ باتری رو به اتمام است، همیشه می‌توانید حالت STAMINA را روشن کنید."</string>

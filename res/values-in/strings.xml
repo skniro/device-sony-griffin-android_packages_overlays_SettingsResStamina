@@ -3,7 +3,7 @@
     <string name="battery_saver">Mode STAMINA</string>
     <string name="battery_saver_auto_routine_summary">Mode STAMINA aktif jika baterai Anda kemungkinan akan habis sebelum pengisian daya berikutnya</string>
     <string name="battery_saver_master_switch_title">Gunakan mode STAMINA</string>
-    <string name="battery_saver_sticky_description_new">Mode STAMINA nonaktif jika baterai ponsel Anda ^1%</string>
+    <string name="battery_saver_sticky_description_new">Mode STAMINA nonaktif jika baterai ponsel Anda %1$s</string>
     <string name="battery_tip_dialog_summary_message">"Penggunaan baterai oleh aplikasi Anda normal. Jika aplikasi terlalu boros menggunakan baterai, ponsel Anda akan menyarankan tindakan yang dapat diambil.
 
 Anda selalu dapat mengaktifkan mode STAMINA jika baterai hampir habis."</string>
