@@ -1,0 +1,10 @@
+﻿build/
+compiled/
+compiled32/
+dist/
+original/
+*.apk
+*.idsig
+*.bin
+*.o
+*.keystore

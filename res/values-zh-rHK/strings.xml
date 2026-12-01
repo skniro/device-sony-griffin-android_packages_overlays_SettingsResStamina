@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_saver">STAMINA模式</string>
+    <string name="battery_saver_auto_routine_summary">如果電量很可能在下次慣常充電時間之前耗盡，STAMINA模式就會自動開啟</string>
+    <string name="battery_saver_master_switch_title">使用STAMINA模式</string>
+    <string name="battery_saver_sticky_description_new">當您的手機電量達到^1%時，STAMINA模式會關閉</string>
+    <string name="battery_tip_dialog_summary_message">"您的應用程式目前的耗電量正常。如果應用程式耗電過多，手機將會為您提供操作建議。
+
+如果電量較低，您可以隨時開啟STAMINA模式。"</string>
+    <string name="battery_tip_early_heads_up_done_title">STAMINA模式已開啟</string>
+    <string name="battery_tip_early_heads_up_title">開啟STAMINA模式</string>
+    <string name="condition_battery_title">STAMINA模式已開啟</string>
+    <string name="dark_ui_mode_disabled_summary_dark_theme_off">由於STAMINA模式而暫時開啟</string>
+    <string name="dark_ui_mode_disabled_summary_dark_theme_on">開啟/由於STAMINA模式已開啟，因此切換功能暫時停用</string>
+    <string name="keywords_battery_saver_schedule">例行, 排定, stamina模式, 省電, 電池, 自動, 百分比</string>
+    <string name="keywords_battery_saver_sticky">stamina模式,相黏,持續,省電,用電量</string>
+</resources>
